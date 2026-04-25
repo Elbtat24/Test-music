@@ -1,5 +1,5 @@
 // تم إضافة مفتاح الـ API الخاص بك
-const API_KEY = 'AIzaSyD4zKeN9jr7RZySOS-oCG-qabG9LD5e0ro'; 
+const API_KEY = 'AIzaSyC86mQ8O79Rbc_xG2myL9236mdAz8iBDG8'; 
 
 let player;
 
